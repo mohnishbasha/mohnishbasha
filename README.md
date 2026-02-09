@@ -2,18 +2,11 @@
 
 # 👋 Hi, I'm Mohinish
 
-I'm a cloud infrastructure,stream processing and distributed systems engineering leader who builds scalable cloud and ml/ai infrastructure and systems.  
-Currently **Principal Infrastructure Engineer at [KumoAI](https://kumo.ai)**  
-Also an **Advisor at [Rappo](https://www.buildrappo.com)**  
+Engineering leader with 20+ years of experience across KumoAI, DeltaStream, Confluent, and SAP Ariba, specializing in cloud infrastructure, real-time data, and distributed systems, scaling teams from 10 to 100+ engineers. Led cloud and streaming platforms from inception to Series A, built multi-cloud, high-availability systems, and grew Developer Productivity from 0 → 25 while supporting org growth from 80 → 600+ engineers. Servant leader focused on customer impact, engineering excellence, and aligning infrastructure, AI-native workflows, and platform strategy with measurable business outcomes.
 
-I write at [serverless.fyi](https://www.serverless.fyi) and help early-stage startups shape their architecture and infra strategy.
-
----
-
-## 🚀 What I'm working on
-- 🧠 KumoAI: Building large-scale ML/AI infra
-- 🛠️ [Advisor Rappo](https://www.buildrappo.com): Enabling trust in new business connections
-- ✍️ Writing about cloud, serverless, and real-time systems
+## Newsletters
+I write at [serverless.fyi](https://www.serverless.fyi), sharing insights on cloud infrastructure, distributed systems, and real-world platform engineering lessons.  
+I also publish at [snackonai.com](https://www.snackonai.com), where I break down AI frameworks, multi-agent systems, and emerging trends in applied AI for builders and founders.
 
 ---
 
