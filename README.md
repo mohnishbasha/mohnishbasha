@@ -27,6 +27,3 @@ I also publish at [snackonai.com](https://www.snackonai.com), where I break down
 - 💼 BlueSky: [mohinishce.bsky.social](@mohinishce.bsky.social)
 
 ---
-
-## 📈 GitHub Stats
-![Mohinish's GitHub stats](https://github-readme-stats.vercel.app/api?username=mohnishbasha&show_icons=true&theme=tokyonight)
