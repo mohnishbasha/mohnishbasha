@@ -20,7 +20,8 @@ I also publish at [snackonai.com](https://www.snackonai.com), where I break down
 ---
 
 ## 📫 How to reach me
-- 🌐 Website: [serverless.fyi](https://www.serverless.fyi)
+- 🌐 Serverless Newsletter: [serverless.fyi](https://www.serverless.fyi)
+- 🧰 SnackOnAI Newsletter: [snackonai.com](https://www.snackonai.com)
 - 💼 LinkedIn: [linkedin.com/in/mohinish](https://linkedin.com/in/mohinish)
 - ✉️ Twitter: [mohinsihbasha](https://x.com/mohinishbasha)
 - 💼 BlueSky: [mohinishce.bsky.social](@mohinishce.bsky.social)
