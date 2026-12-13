@@ -2,7 +2,18 @@
 
 # 👋 Hi, I'm Mohinish
 
-Engineering leader with 20+ years of experience across KumoAI, DeltaStream, Confluent, and SAP Ariba, specializing in cloud infrastructure, real-time data, and distributed systems, scaling teams from 10 to 100+ engineers. Led cloud and streaming platforms from inception to Series A, built multi-cloud, high-availability systems, and grew Developer Productivity from 0 → 25 while supporting org growth from 80 → 600+ engineers. Servant leader focused on customer impact, engineering excellence, and aligning infrastructure, AI-native workflows, and platform strategy with measurable business outcomes.
+**Engineering & Product Leader · Cloud Infrastructure · Distributed Systems · Real-Time & AI-Native Platforms**
+
+I design and scale the distributed systems behind real-time data, developer platforms, and cloud-native AI infrastructure. Over 22+ years I've worked across enterprise, startup, and scale-up teams:
+
+- **Kumo AI**: led cloud infrastructure for a graph-native ML platform across SaaS, multi-tenant, and BYOC deployments. Owned the Kubernetes-on-AWS roadmap, SOC 2, cost engineering, and observability.
+- **DeltaStream**: founding-level infra for a serverless streaming platform. Architected the multi-cloud (AWS + GCP) Flink-based platform from scratch, taking it from zero to millions in revenue and from seed to Series A.
+- **Confluent**: built Developer Productivity from 0 → 25 engineers while the org grew from 80 → 600+. Cut release cycles from weeks to hours.
+- **SAP Ariba**: helped scale the commerce network from $50B → $500B, leading 40+ engineers across 5 global datacenters. Ariba Star Award recipient and patent holder (Chaos Engineering via ML).
+
+Today I'm building [**Serverlessvc**](https://serverlessvc.com), an AI software, media, and investing studio (Austin · San Jose · India), and I work with founders on infrastructure-heavy and AI-native systems as an advisor or collaborator, or in early-stage roles. More at [mohinish.com](https://mohinish.com).
+
+> *Correctness before cleverness. Infrastructure should disappear behind developer experience. Platform engineering is leverage, not support work.*
 
 ## Newsletters
 I write at [serverless.fyi](https://www.serverless.fyi), sharing insights on cloud infrastructure, distributed systems, and real-world platform engineering lessons.  
@@ -20,10 +31,12 @@ I also publish at [snackonai.com](https://www.snackonai.com), where I break down
 ---
 
 ## 📫 How to reach me
+- 🏠 Website: [mohinish.com](https://mohinish.com)
+- 🚀 Serverlessvc: [serverlessvc.com](https://serverlessvc.com)
 - 🌐 Serverless Newsletter: [serverless.fyi](https://www.serverless.fyi)
 - 🧰 SnackOnAI Newsletter: [snackonai.com](https://www.snackonai.com)
-- 💼 LinkedIn: [linkedin.com/in/mohinish](https://linkedin.com/in/mohinish)
-- ✉️ Twitter: [mohinsihbasha](https://x.com/mohinishbasha)
-- 💼 BlueSky: [mohinishce.bsky.social](@mohinishce.bsky.social)
+- 💼 LinkedIn: [linkedin.com/in/mohinishbasha](https://www.linkedin.com/in/mohinishbasha/)
+- 🐦 X/Twitter: [@mohinishbasha](https://x.com/mohinishbasha)
+- 🦋 Bluesky: [mohinishce.bsky.social](https://bsky.app/profile/mohinishce.bsky.social)
 
 ---
