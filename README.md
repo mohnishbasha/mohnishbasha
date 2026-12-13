@@ -6,10 +6,10 @@
 
 I design and scale the distributed systems behind real-time data, developer platforms, and cloud-native AI infrastructure. Over 22+ years I've worked across enterprise, startup, and scale-up teams:
 
-- **Kumo AI**: led cloud infrastructure for a graph-native ML platform across SaaS, multi-tenant, and BYOC deployments. Owned the Kubernetes-on-AWS roadmap, SOC 2, cost engineering, and observability.
-- **DeltaStream**: founding-level infra for a serverless streaming platform. Architected the multi-cloud (AWS + GCP) Flink-based platform from scratch, taking it from zero to millions in revenue and from seed to Series A.
-- **Confluent**: built Developer Productivity from 0 → 25 engineers while the org grew from 80 → 600+. Cut release cycles from weeks to hours.
-- **SAP Ariba**: helped scale the commerce network from $50B → $500B, leading 40+ engineers across 5 global datacenters. Ariba Star Award recipient and patent holder (Chaos Engineering via ML).
+- **Kumo AI** (Engineering Leader, AI-Native Cloud Infrastructure): led cloud infrastructure for a graph-native ML platform across SaaS, multi-tenant, and BYOC deployments. Owned the Kubernetes-on-AWS roadmap, SOC 2, cost engineering, and observability.
+- **DeltaStream** (Head of Cloud & Stream Processing Infrastructure): founding-level infra for a serverless streaming platform. Architected the multi-cloud (AWS + GCP) Flink-based platform from scratch, taking it from zero to millions in revenue and from seed to Series A.
+- **Confluent** (Engineering Leader): built Developer Productivity from 0 → 25 engineers while the org grew from 80 → 600+. Cut release cycles from weeks to hours.
+- **SAP Ariba** (Engineering Manager): helped scale the commerce network from $50B → $500B, leading 40+ engineers across 5 global datacenters. Ariba Star Award recipient and patent holder (Chaos Engineering via ML).
 
 Today I'm building [**Serverlessvc**](https://serverlessvc.com), an AI software, media, and investing studio (Austin · San Jose · India), and I work with founders on infrastructure-heavy and AI-native systems as an advisor or collaborator, or in early-stage roles. More at [mohinish.com](https://mohinish.com).
 
