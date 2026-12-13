@@ -16,8 +16,10 @@ Today I'm building [**Serverlessvc**](https://serverlessvc.com), an AI software,
 > *Correctness before cleverness. Infrastructure should disappear behind developer experience. Platform engineering is leverage, not support work.*
 
 ## Newsletters
-I write at [serverless.fyi](https://www.serverless.fyi), sharing insights on cloud infrastructure, distributed systems, and real-world platform engineering lessons.  
-I also publish at [snackonai.com](https://www.snackonai.com), where I break down AI frameworks, multi-agent systems, and emerging trends in applied AI for builders and founders.
+📬 **Main newsletter: [SnackOnAI](https://www.snackonai.com).** I break down AI frameworks, multi-agent systems, and emerging trends in applied AI for builders and founders.
+
+- [serverless.fyi](https://www.serverless.fyi): cloud infrastructure, distributed systems, and real-world platform engineering lessons.
+- [SnackOnStocks](https://www.snackonstocks.com): bite-sized takes on stocks and markets.
 
 ---
 
@@ -33,8 +35,9 @@ I also publish at [snackonai.com](https://www.snackonai.com), where I break down
 ## 📫 How to reach me
 - 🏠 Website: [mohinish.com](https://mohinish.com)
 - 🚀 Serverlessvc: [serverlessvc.com](https://serverlessvc.com)
+- 🧰 SnackOnAI Newsletter (main): [snackonai.com](https://www.snackonai.com)
 - 🌐 Serverless Newsletter: [serverless.fyi](https://www.serverless.fyi)
-- 🧰 SnackOnAI Newsletter: [snackonai.com](https://www.snackonai.com)
+- 📈 SnackOnStocks Newsletter: [snackonstocks.com](https://www.snackonstocks.com)
 - 💼 LinkedIn: [linkedin.com/in/mohinishbasha](https://www.linkedin.com/in/mohinishbasha/)
 - 🐦 X/Twitter: [@mohinishbasha](https://x.com/mohinishbasha)
 - 🦋 Bluesky: [mohinishce.bsky.social](https://bsky.app/profile/mohinishce.bsky.social)
