@@ -1,5 +1,3 @@
-“You found a secret! mohinish/mohinish is a ✨ special repository that you can use to add a README to your GitHub profile.”
-
 # 👋 Hi, I'm Mohinish
 
 **Engineering & Product Leader · Cloud Infrastructure · Distributed Systems · Real-Time & AI-Native Platforms**
